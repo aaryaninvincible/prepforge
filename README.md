@@ -5,6 +5,10 @@
 
 ---
 
+## Where to start
+
+Choose a practice problem, write a solution and test a boundary case in the code runner. For local development, follow the setup section before using the sandbox.
+
 ## 📸 Platform Dashboard & Sandbox Code Runner Preview
 
 <p align="center">
@@ -51,4 +55,3 @@ npm run test
 
 ## 📄 License
 Developed by **[Aryan Raikwar (aaryaninvincible)](https://github.com/aaryaninvincible)**. Distributed under the MIT License.
-
